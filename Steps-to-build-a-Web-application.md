@@ -1,5 +1,3 @@
-### Steps to follow to build a Web application
-
 To build any production ready web applications, we have to follow some steps listed below
 
 #### Requirements clarification
